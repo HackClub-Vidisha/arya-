@@ -1,0 +1,11 @@
+*{
+    background-color: rgb(155, 25, 25);
+   color: rgb(0, 0, 0);
+}
+
+a { color: rgb(255, 255, 255);}
+h1{color: rgb(60, 255, 0);}
+h2{color: rgb(255, 153, 0);}
+img {
+    width: 500px;
+}
